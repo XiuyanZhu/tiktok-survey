@@ -565,7 +565,7 @@
                     body: JSON.stringify(results)
                 })
                 .then(() => {
-                    alert('✅ 구글 드라이브 "rowdata" 폴더에 CSV로 저장되었습니다!');
+                    alert('✅ 제출 완료 되었습니다! 실험에 참여해주셔서 감사합니다!');
                     // 로컬 백업 (JSON)
                     const blob = new Blob([JSON.stringify(results, null, 2)], {type: 'application/json'});
                     const url = URL.createObjectURL(blob);
